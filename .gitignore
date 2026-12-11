@@ -1,0 +1,20 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS files
+.DS_Store
+
+# Old test dataset
+articles.csv
+
+# Raw and intermediate data
+data/*
+!data/economist_ner_frequency.csv
+!data/economist_ner_article_frequency.csv
+!data/top_15_entities.png
+analyzer.py

@@ -1,0 +1,167 @@
+﻿entity,label,article_frequency
+AI,ORG,24
+China,GPE,21
+Britain,GPE,14
+America,GPE,14
+Europe,LOC,11
+Donald Trump,PERSON,9
+Ukraine,GPE,7
+Nobel,WORK_OF_ART,7
+Cuba,GPE,6
+France,GPE,5
+American,NORP,5
+Israel,GPE,5
+Brazil,GPE,4
+Democrats,NORP,3
+Japan,GPE,3
+India,GPE,3
+Spain,GPE,3
+Japanese,NORP,3
+Russia,GPE,3
+Checks and Balance,ORG,3
+Elizabeth Holmes,PERSON,3
+this week,DATE,3
+Indonesia,GPE,3
+Indian,NORP,2
+Congo,GPE,2
+Italy,GPE,2
+Canada,GPE,2
+German,NORP,2
+Congress,ORG,2
+Iran,GPE,2
+Republicans,NORP,2
+Sam Bankman-Fried,PERSON,2
+Binyamin Netanyahu,ORG,2
+one,CARDINAL,2
+Mars,LOC,2
+Middle East Dispatch,LOC,2
+MAGA,ORG,2
+Lebanon,GPE,2
+Latin America,LOC,2
+Saudi,NORP,2
+European,NORP,2
+Analysing Africa,PERSON,2
+Saudi Arabia,GPE,2
+Germany,GPE,2
+Russian,NORP,2
+Vladimir Putin,PERSON,2
+Pakistan,GPE,2
+Rastafarians,NORP,1
+Richard Nixon,PERSON,1
+1,CARDINAL,1
+Portugal,GPE,1
+Plot Twist Newsletter,ORG,1
+Plot Twist,ORG,1
+Paraguay,ORG,1
+OpenAI,GPE,1
+Nobel prizes for science,WORK_OF_ART,1
+Nigeria,GPE,1
+Netflix,ORG,1
+Netanyahu,PERSON,1
+Napoleon,ORG,1
+Myanmar,GPE,1
+Muhammad bin Salman,PERSON,1
+Perry Mehrling,ORG,1
+Taiwan Travelogue,WORK_OF_ART,1
+Siberia,LOC,1
+miniatures,DATE,1
+Vivek Ramaswamy,PERSON,1
+William Ruto’s,PERSON,1
+Zack Polanski,PERSON,1
+century,DATE,1
+decades,DATE,1
+hundreds,CARDINAL,1
+second,ORDINAL,1
+Valley,LOC,1
+socialists,NORP,1
+the International Criminal Court,ORG,1
+the Long March,DATE,1
+the Middle East,LOC,1
+this year,DATE,1
+two,CARDINAL,1
+Venezuela,GPE,1
+Urban,ORG,1
+Silicon Valley,LOC,1
+The City of London,GPE,1
+Silicon Valley’s,LOC,1
+Social Security,ORG,1
+Superstar,ORG,1
+Marco Rubio’s,PERSON,1
+Tango,PERSON,1
+Texas,GPE,1
+The Scottish National Party,ORG,1
+Unruly,ORG,1
+The Social Reckoning”,WORK_OF_ART,1
+Three,CARDINAL,1
+Trump,ORG,1
+Two,CARDINAL,1
+UAE,ORG,1
+UN,ORG,1
+Mark Carney,PERSON,1
+John Healey,PERSON,1
+Malcolm Gladwell,PERSON,1
+Arson,PERSON,1
+Democrat,NORP,1
+Dad’s Army,ORG,1
+Cyril Hilsum,PERSON,1
+Commerzbank,ORG,1
+Christian,NORP,1
+Cartoon,ORG,1
+Can Lula,PERSON,1
+Café Europa,PERSON,1
+Brussels,GPE,1
+British,NORP,1
+Big Tobacco’s,ORG,1
+Bhutan,GPE,1
+Asian,NORP,1
+Asia Bulletin,LOC,1
+Arab,NORP,1
+MI6,PERSON,1
+Annie Dillard,PERSON,1
+Anne Carson,PERSON,1
+Andrew Ng,PERSON,1
+Americans,NORP,1
+Alice Weidel,PERSON,1
+Albania,GPE,1
+Alaska,GPE,1
+African,NORP,1
+Africa,LOC,1
+2026,DATE,1
+2022,DATE,1
+2010s,DATE,1
+20-year,DATE,1
+120bn,MONEY,1
+Democratic,NORP,1
+Disney,ORG,1
+Donald Trump’s,PERSON,1
+Elon Musk,PERSON,1
+MBS,PERSON,1
+Laos,GPE,1
+Kenyans,NORP,1
+Kennedy,PERSON,1
+Kemi Badenoch's,PERSON,1
+Kemi Badenoch,GPE,1
+KGB,ORG,1
+Joseph Kabila’s,PERSON,1
+Joseph Kabila,PERSON,1
+Jon Ossoff,PERSON,1
+"10,000",CARDINAL,1
+Jeffrey Archer,PERSON,1
+Jamaica,GPE,1
+Jaguar,ORG,1
+Italians,NORP,1
+Indians,NORP,1
+IMF,ORG,1
+House,ORG,1
+Harel Shapira,PERSON,1
+Gulf,LOC,1
+Greens,NORP,1
+Gen Z,WORK_OF_ART,1
+Gaza,GPE,1
+Ethiopia,GPE,1
+Eritrea,GPE,1
+English,NORP,1
+England,GPE,1
+Emirati,GPE,1
+Elon Musk's,PERSON,1
+year,DATE,1

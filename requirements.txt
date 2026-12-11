@@ -1,0 +1,6 @@
+pandas==2.0.3
+nltk==3.9.1
+spacy==3.7.5
+matplotlib==3.7.5
+feedparser==6.0.12
+requests==2.31.0
